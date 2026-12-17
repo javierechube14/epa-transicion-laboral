@@ -1,5 +1,8 @@
 # Educación y desigualdad laboral entre jóvenes adultos en España (2021–2026)
 
+> **English abstract.** Using quarterly Spanish Labour Force Survey (EPA) microdata from 2021 to 2026, this reproducible R and Quarto report examines how education, sex and territory relate to employment among adults aged 25–34. The adjusted gender employment gap narrows sharply at higher levels of education, without disappearing entirely. Full report in Spanish: https://javierechube14.github.io/epa-transicion-laboral/
+
+
 Análisis reproducible en R y Quarto sobre la relación entre nivel educativo, ocupación, sexo y territorio a partir de los microdatos de la Encuesta de Población Activa (EPA).
 
 🔗 **[Ver informe interactivo completo en GitHub Pages](https://javierechube14.github.io/epa-transicion-laboral/)**
