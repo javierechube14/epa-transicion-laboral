@@ -1,4 +1,6 @@
-# Educación y desigualdad laboral entre jóvenes adultos en España (2021–2026)
+# Education and Labour-Market Inequality among Young Adults in Spain (2021–2026)
+
+**Report language: Spanish. English abstract below.**
 
 > **English abstract.** Using quarterly Spanish Labour Force Survey (EPA) microdata from 2021 to 2026, this reproducible R and Quarto report examines how education, sex and territory relate to employment among adults aged 25–34. The adjusted gender employment gap narrows sharply at higher levels of education, without disappearing entirely. Full report in Spanish: https://javierechube14.github.io/epa-transicion-laboral/
 
